@@ -1,0 +1,13 @@
+import sys 
+if len(sys.avg)==2!
+script_name=sys.avg[0]
+array=[none]*11
+array[10]=sys_avg[1]
+else:
+array=[1,2,3,9,7,10,5]
+sumofelements:sum(array)
+print("Sum of elements:",sumofelements)
+avgofelements=sumofelements/len(array)
+print("Average of elements:",avgofelements)
+print("Max elements:",max(array))
+print("Min elements:",min(array))
