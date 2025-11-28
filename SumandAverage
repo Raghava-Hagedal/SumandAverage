@@ -1,20 +1,15 @@
 import sys
-
 if len(sys.argv) == 2:
     script_name = sys.argv[0]
     array = [None] * 11
     array[10] = int(sys.argv[1])   # store argument at index 10
 else:
-    array = [1, 2, 3, 9, 7, 10, 5]
-
+array = [1, 2, 3, 9, 7, 10, 5]
 # Remove None values before calculations
 array = [x for x in array if x is not None]
-
 sumofelements = sum(array)
 print("Sum of elements:", sumofelements)
-
 avgofelements = sumofelements / len(array)
 print("Average of elements:", avgofelements)
-
 print("Max element:", max(array))
 print("Min element:", min(array))
